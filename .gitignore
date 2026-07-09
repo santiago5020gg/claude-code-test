@@ -1,0 +1,16 @@
+node_modules
+.next/
+tsconfig.tsbuildinfo
+
+# Keep environment variables out of version control
+.env
+.env.*
+
+# Test coverage
+coverage/
+
+# Playwright MCP screenshots
+.playwright-mcp/
+
+# Claude Code local settings (contains tokens)
+.claude/settings.local.json
